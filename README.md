@@ -1,2 +1,0 @@
-# kriptografi
-tugas kriptografi
